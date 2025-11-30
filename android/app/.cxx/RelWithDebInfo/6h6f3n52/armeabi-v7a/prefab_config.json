@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "prefabPath": "/home/freakbleak1337/.gradle/caches/modules-2/files-2.1/com.google.prefab/cli/2.1.0/aa32fec809c44fa531f01dcfb739b5b3304d3050/cli-2.1.0-all.jar",
+  "packages": [
+    "/home/freakbleak1337/.gradle/caches/8.11.1/transforms/627d256fc8e3faa2f1fc9abd15a9d2e2/transformed/jetified-react-android-0.77.3-release/prefab",
+    "/home/freakbleak1337/hillpods-default/Taxido_driver/node_modules/react-native-reanimated/android/build/intermediates/prefab_package/release/prefab",
+    "/home/freakbleak1337/.gradle/caches/8.11.1/transforms/6e8917ece1ca1f5ddc2aa31e3298413f/transformed/jetified-hermes-android-0.77.3-release/prefab",
+    "/home/freakbleak1337/.gradle/caches/8.11.1/transforms/3310253300d1a91d0e840214f036fdb6/transformed/jetified-fbjni-0.7.0/prefab"
+  ]
+}

@@ -1,0 +1,13 @@
+What's New in v1.0.6:
+
+🐛 Bug Fixes:
+• Fixed app hanging on splash screen
+• Fixed ride assignment - now only receive rides matching your vehicle type
+• Improved app stability and performance
+
+✨ Improvements:
+• Updated splash screen branding
+• Better notification handling
+• Enhanced error messages
+
+Thank you for driving with Hillpods! 🚗
