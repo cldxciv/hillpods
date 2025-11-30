@@ -1,0 +1,85 @@
+{
+  "project_info": {
+    "project_number": "211622516471",
+    "firebase_url": "https://taxi-664e3-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "taxi-664e3",
+    "storage_bucket": "taxi-664e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211622516471:android:475416ef498814d920a5f2",
+        "android_client_info": {
+          "package_name": "com.hillpodsdriverapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "211622516471-hina0ss9depj9prs59kn3c8dvglmsrcs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hillpodsdriverapp",
+            "certificate_hash": "2ba51297bc3620c9a24fd491e56d15e48fd86091"
+          }
+        },
+        {
+          "client_id": "211622516471-93inuns70km7gd2756ho3nhr88n2mlv8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj6w4txFC7e_gd_6q3KPzeYsDuSsJ6sHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "211622516471-93inuns70km7gd2756ho3nhr88n2mlv8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211622516471:android:f86c4490ada3f3b020a5f2",
+        "android_client_info": {
+          "package_name": "com.hillpodsuserapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "211622516471-58bts9s9rb5bd3tb3v97qjt8bfj8foh0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hillpodsuserapp",
+            "certificate_hash": "56e4803684bc6349744be1fbdcef656192b544df"
+          }
+        },
+        {
+          "client_id": "211622516471-93inuns70km7gd2756ho3nhr88n2mlv8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj6w4txFC7e_gd_6q3KPzeYsDuSsJ6sHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "211622516471-93inuns70km7gd2756ho3nhr88n2mlv8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
